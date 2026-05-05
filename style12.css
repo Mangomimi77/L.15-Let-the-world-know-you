@@ -1,0 +1,8 @@
+footer{
+    background: purple;
+    width: 100%;
+}
+footer a{
+    color: cadetblue;
+    text-decoration: none;
+}
